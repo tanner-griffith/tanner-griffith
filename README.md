@@ -1,8 +1,7 @@
 # Tanner Griffith
 
-I'm an Enterprise Customer Success Manager, running a book of 42 accounts worth $2M in ARR. I taught myself to build with Claude Code and started writing the tools I need for myself.
-
-The systems I build now run alongside my actual job, every working day: morning briefs, meeting prep, churn-risk flags, CRM drafts. The rule I stick to is simple: the numbers get computed by code, the model writes the sentences, and I read everything before it goes out.
+Building dependable AI systems that solve real operational problems.
+tannergriffith.me
 
 ## Stack
 
